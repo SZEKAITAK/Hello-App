@@ -1,36 +1,27 @@
 import math
 import streamlit as st
-
-
 # --- Calculation Functions ---
 def add(a, b):
     return a + b
 
-
 def subtract(a, b):
     return a - b
-
 
 def multiply(a, b):
     return a * b
 
-
 def divide(a, b):
     return a / b if b != 0 else "Error: Division by zero"
-
 
 def sine(a):
     # math.sin() expects radians. Use math.radians(a) if entering degrees.
     return math.sin(a)
 
-
 def log10(a):
     return math.log10(a) if a > 0 else "Error: Input must be greater than 0"
 
-
 def ln(a):
     return math.log(a) if a > 0 else "Error: Input must be greater than 0"
-
 
 # --- Main Application ---
 def main():
@@ -43,11 +34,7 @@ def main():
 
     # Input fields
     num1 = st.number_input("Enter first number", value=0.0)
-    num2 = st.number_input(
-        "Enter second number",
-        value=0.0,
-        disabled=(operation in single_input_ops)
-    )
+    num2 = st.number_input("Enter second number",value=0.0,disabled=(operation in single_input_ops))
 
     # Calculate
     if st.button("Calculate"):
