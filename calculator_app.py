@@ -19,7 +19,7 @@ if st.button("Calculate"):
     elif operation == "Multiply":
         result = num1 * num2
     elif operation == "Divide":
-        result = num1 / num2 if num2 != 0 else "Error: Division by zero"
+        result = num1 / num2 if num2 != 0 else st.warning("Error: Division by zero")
     elif operation == "Sin":
         result = "I don't know"
     
